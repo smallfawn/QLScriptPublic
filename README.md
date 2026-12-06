@@ -12,12 +12,6 @@ https://free.supxh.xin/register?code=BVDU5Y
 https://vsllm.com/register?aff=5Wvk
 
 
-https://tabitoken.com/sign-up?aff=c6Rg  
-
-
-https://gorouter.app/sign-up?aff=ZXsr 
-
-
 https://agentrouter.org/register?aff=s51d
 
 
@@ -27,8 +21,16 @@ https://api2.gemai.cc/sign-up?aff=Fjsj
 https://api456.me/register?aff=yBOp
 
 
+以下三个暂时不可用
+
+
 https://api.justwoker.icu/sign-up?aff=nUng
 
+
+https://tabitoken.com/sign-up?aff=c6Rg  
+
+
+https://gorouter.app/sign-up?aff=ZXsr 
 
 访问不了就用梯子
 注册不了就用第三方登录
