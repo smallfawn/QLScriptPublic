@@ -1,5 +1,9 @@
 ## 免费AI中转站
 
+https://codex-relay.codes/register?aff=YCvN
+
+
+https://docode.cc/register?aff=pSRW
 
 
 https://free.supxh.xin/register?code=BVDU5Y
