@@ -1,5 +1,9 @@
 ## 免费AI中转站
 
+
+https://go.penguin.ooo/?invite=yBynAcF8WKMZ
+
+
 https://codex-relay.codes/register?aff=YCvN
 
 
